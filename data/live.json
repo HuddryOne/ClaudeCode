@@ -1,10 +1,10 @@
 {
  "sources": {
-  "f1": "2026-12-26T10:57:57.077Z",
-  "nflStandings": "2026-12-26T10:57:57.077Z",
-  "broncosRoster": "2026-12-26T10:57:57.077Z",
-  "broncosSchedule": "2026-12-26T10:57:57.077Z",
-  "nflLeague": "2026-12-26T10:57:57.077Z",
+  "f1": "2026-12-27T11:09:09.740Z",
+  "nflStandings": "2026-12-27T11:09:09.740Z",
+  "broncosRoster": "2026-12-27T11:09:09.740Z",
+  "broncosSchedule": "2026-12-27T11:09:09.740Z",
+  "nflLeague": "2026-12-27T11:09:09.740Z",
   "f1Stats": "2026-12-21T11:47:57.875Z",
   "f1Champions": "2026-12-21T11:47:57.875Z"
  },
@@ -431,7 +431,7 @@
    "North": [
     [
      "Cincinnati Bengals",
-     9,
+     10,
      5
     ],
     [
@@ -466,7 +466,7 @@
     [
      "Indianapolis Colts",
      4,
-     10
+     11
     ],
     [
      "Tennessee Titans",
@@ -507,7 +507,7 @@
     ],
     [
      "Washington Commanders",
-     6,
+     7,
      7,
      1
     ],
@@ -536,7 +536,7 @@
     [
      "Minnesota Vikings",
      10,
-     4
+     5
     ],
     [
      "Green Bay Packers",
@@ -789,11 +789,6 @@
   ],
   [
    "LB",
-   "Red Murdock",
-   "Nr. 50 · Rookie · Buffalo"
-  ],
-  [
-   "LB",
    "Que Robinson",
    "Nr. 51 · 2. NFL-Jahr · Alabama"
   ],
@@ -801,11 +796,6 @@
    "LB",
    "Jordan Turner",
    "Nr. 55 · 2. NFL-Jahr · Michigan State"
-  ],
-  [
-   "LB",
-   "Johnny Walker",
-   "Nr. 59 · 2. NFL-Jahr · Missouri"
   ],
   [
    "LB",
@@ -998,6 +988,16 @@
    "LB",
    "Jack Dingle",
    "Rookie · Cincinnati"
+  ],
+  [
+   "LB",
+   "Red Murdock",
+   "Nr. 50 · Rookie · Buffalo"
+  ],
+  [
+   "LB",
+   "Johnny Walker",
+   "Nr. 59 · 2. NFL-Jahr · Missouri"
   ],
   [
    "S",
@@ -1197,7 +1197,7 @@
   ],
   "bye": 10
  },
- "updated": "2026-12-26T10:57:57.077Z",
+ "updated": "2026-12-27T11:09:09.740Z",
  "nflLeague": {
   "divisions": {
    "AFC": {
@@ -1398,8 +1398,8 @@
       "stats": {
        "clincher": "e",
        "differential": "-56",
-       "gamesBehind": "4.5",
-       "gamesbehind": "4.5",
+       "gamesBehind": "5",
+       "gamesbehind": "5",
        "losses": "9",
        "playoffSeed": "12",
        "playoffseed": "12",
@@ -1443,23 +1443,23 @@
       "abbr": "CIN",
       "name": "Cincinnati Bengals",
       "stats": {
-       "differential": "+61",
+       "differential": "+79",
        "gamesBehind": "-",
        "gamesbehind": "-",
        "losses": "5",
        "playoffSeed": "4",
        "playoffseed": "4",
-       "pointDifferential": "+61",
-       "pointdifferential": "+61",
-       "pointsAgainst": "316",
-       "pointsagainst": "316",
-       "pointsFor": "377",
-       "pointsfor": "377",
-       "streak": "L1",
+       "pointDifferential": "+79",
+       "pointdifferential": "+79",
+       "pointsAgainst": "339",
+       "pointsagainst": "339",
+       "pointsFor": "418",
+       "pointsfor": "418",
+       "streak": "W1",
        "ties": "0",
-       "winPercent": ".643",
-       "winpercent": ".643",
-       "wins": "9",
+       "winPercent": ".667",
+       "winpercent": ".667",
+       "wins": "10",
        "divisionLosses": "2",
        "divisionlosses": "2",
        "divisionRecord": "2-2",
@@ -1470,16 +1470,16 @@
        "divisionwins": "2.000",
        "lockedDivRank": "0",
        "lockeddivrank": "0",
-       "overall": "9-5",
-       "total": "9-5",
+       "overall": "10-5",
+       "total": "10-5",
        "Home": "5-1",
        "home": "5-1",
-       "Road": "4-4",
-       "road": "4-4",
+       "Road": "5-4",
+       "road": "5-4",
        "vs. Div.": "2-2",
        "vsdiv": "2-2",
-       "vs. Conf.": "6-3",
-       "vsconf": "6-3"
+       "vs. Conf.": "7-3",
+       "vsconf": "7-3"
       }
      },
      {
@@ -1488,8 +1488,8 @@
       "name": "Pittsburgh Steelers",
       "stats": {
        "differential": "+20",
-       "gamesBehind": "0.5",
-       "gamesbehind": "0.5",
+       "gamesBehind": "1",
+       "gamesbehind": "1",
        "losses": "5",
        "playoffSeed": "6",
        "playoffseed": "6",
@@ -1532,8 +1532,8 @@
       "name": "Cleveland Browns",
       "stats": {
        "differential": "-12",
-       "gamesBehind": "1",
-       "gamesbehind": "1",
+       "gamesBehind": "1.5",
+       "gamesbehind": "1.5",
        "losses": "6",
        "playoffSeed": "8",
        "playoffseed": "8",
@@ -1674,22 +1674,22 @@
       "name": "Indianapolis Colts",
       "stats": {
        "clincher": "e",
-       "differential": "-69",
-       "gamesBehind": "6",
-       "gamesbehind": "6",
-       "losses": "10",
+       "differential": "-87",
+       "gamesBehind": "6.5",
+       "gamesbehind": "6.5",
+       "losses": "11",
        "playoffSeed": "13",
        "playoffseed": "13",
-       "pointDifferential": "-69",
-       "pointdifferential": "-69",
-       "pointsAgainst": "351",
-       "pointsagainst": "351",
-       "pointsFor": "282",
-       "pointsfor": "282",
-       "streak": "L1",
+       "pointDifferential": "-87",
+       "pointdifferential": "-87",
+       "pointsAgainst": "392",
+       "pointsagainst": "392",
+       "pointsFor": "305",
+       "pointsfor": "305",
+       "streak": "L2",
        "ties": "0",
-       "winPercent": ".286",
-       "winpercent": ".286",
+       "winPercent": ".267",
+       "winpercent": ".267",
        "wins": "4",
        "divisionLosses": "4",
        "divisionlosses": "4",
@@ -1703,16 +1703,16 @@
        "eliminateddate": "2026-12-20",
        "lockedDivRank": "0",
        "lockeddivrank": "0",
-       "overall": "4-10",
-       "total": "4-10",
-       "Home": "2-4",
-       "home": "2-4",
+       "overall": "4-11",
+       "total": "4-11",
+       "Home": "2-5",
+       "home": "2-5",
        "Road": "2-6",
        "road": "2-6",
        "vs. Div.": "1-4",
        "vsdiv": "1-4",
-       "vs. Conf.": "2-7",
-       "vsconf": "2-7"
+       "vs. Conf.": "2-8",
+       "vsconf": "2-8"
       }
      },
      {
@@ -2093,23 +2093,23 @@
       "abbr": "WSH",
       "name": "Washington Commanders",
       "stats": {
-       "differential": "-20",
-       "gamesBehind": "2",
-       "gamesbehind": "2",
+       "differential": "-13",
+       "gamesBehind": "1.5",
+       "gamesbehind": "1.5",
        "losses": "7",
        "playoffSeed": "10",
        "playoffseed": "10",
-       "pointDifferential": "-20",
-       "pointdifferential": "-20",
-       "pointsAgainst": "328",
-       "pointsagainst": "328",
-       "pointsFor": "308",
-       "pointsfor": "308",
-       "streak": "L1",
+       "pointDifferential": "-13",
+       "pointdifferential": "-13",
+       "pointsAgainst": "338",
+       "pointsagainst": "338",
+       "pointsFor": "325",
+       "pointsfor": "325",
+       "streak": "W1",
        "ties": "1",
-       "winPercent": ".464",
-       "winpercent": ".464",
-       "wins": "6",
+       "winPercent": ".500",
+       "winpercent": ".500",
+       "wins": "7",
        "divisionLosses": "2",
        "divisionlosses": "2",
        "divisionRecord": "2-2-1",
@@ -2120,16 +2120,16 @@
        "divisionwins": "2.000",
        "lockedDivRank": "0",
        "lockeddivrank": "0",
-       "overall": "6-7-1",
-       "total": "6-7-1",
+       "overall": "7-7-1",
+       "total": "7-7-1",
        "Home": "4-3-1",
        "home": "4-3-1",
-       "Road": "2-4",
-       "road": "2-4",
+       "Road": "3-4",
+       "road": "3-4",
        "vs. Div.": "2-2-1",
        "vsdiv": "2-2-1",
-       "vs. Conf.": "4-5-1",
-       "vsconf": "4-5-1"
+       "vs. Conf.": "5-5-1",
+       "vsconf": "5-5-1"
       }
      }
     ],
@@ -2233,22 +2233,22 @@
       "abbr": "MIN",
       "name": "Minnesota Vikings",
       "stats": {
-       "differential": "+50",
-       "gamesBehind": "1.5",
-       "gamesbehind": "1.5",
-       "losses": "4",
+       "differential": "+43",
+       "gamesBehind": "2",
+       "gamesbehind": "2",
+       "losses": "5",
        "playoffSeed": "6",
        "playoffseed": "6",
-       "pointDifferential": "+50",
-       "pointdifferential": "+50",
-       "pointsAgainst": "228",
-       "pointsagainst": "228",
-       "pointsFor": "278",
-       "pointsfor": "278",
-       "streak": "L1",
+       "pointDifferential": "+43",
+       "pointdifferential": "+43",
+       "pointsAgainst": "245",
+       "pointsagainst": "245",
+       "pointsFor": "288",
+       "pointsfor": "288",
+       "streak": "L2",
        "ties": "0",
-       "winPercent": ".714",
-       "winpercent": ".714",
+       "winPercent": ".667",
+       "winpercent": ".667",
        "wins": "10",
        "divisionLosses": "2",
        "divisionlosses": "2",
@@ -2260,16 +2260,16 @@
        "divisionwins": "3.000",
        "lockedDivRank": "0",
        "lockeddivrank": "0",
-       "overall": "10-4",
-       "total": "10-4",
-       "Home": "5-2",
-       "home": "5-2",
+       "overall": "10-5",
+       "total": "10-5",
+       "Home": "5-3",
+       "home": "5-3",
        "Road": "5-2",
        "road": "5-2",
        "vs. Div.": "3-2",
        "vsdiv": "3-2",
-       "vs. Conf.": "7-3",
-       "vsconf": "7-3"
+       "vs. Conf.": "7-4",
+       "vsconf": "7-4"
       }
      },
      {
@@ -3116,6 +3116,428 @@
      "venue": "Caesars Superdome, New Orleans"
     }
    },
+   "BAL": {
+    "id": "33",
+    "abbr": "BAL",
+    "name": "Baltimore Ravens",
+    "short": "Ravens",
+    "location": "Baltimore",
+    "color": "29126f",
+    "alt": "000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+    "standing": "12th in American Football Conference",
+    "record": {
+     "total": "4-9-1",
+     "home": "1-5",
+     "road": "3-4-1"
+    },
+    "venue": "M&T Bank Stadium, Baltimore, MD",
+    "last10": [
+     {
+      "id": "401873128",
+      "date": "2026-12-20T18:00Z",
+      "week": 15,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "23",
+       "abbr": "PIT",
+       "name": "Pittsburgh Steelers",
+       "score": "13",
+       "winner": false,
+       "q": [
+        "0",
+        "10",
+        "0",
+        "3",
+        "0"
+       ]
+      },
+      "away": {
+       "id": "33",
+       "abbr": "BAL",
+       "name": "Baltimore Ravens",
+       "score": "13",
+       "winner": false,
+       "q": [
+        "0",
+        "7",
+        "0",
+        "6",
+        "0"
+       ]
+      },
+      "venue": "Acrisure Stadium, Pittsburgh"
+     },
+     {
+      "id": "401873116",
+      "date": "2026-12-13T18:00Z",
+      "week": 14,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "33",
+       "abbr": "BAL",
+       "name": "Baltimore Ravens",
+       "score": "32",
+       "winner": false,
+       "q": [
+        "9",
+        "7",
+        "0",
+        "16"
+       ]
+      },
+      "away": {
+       "id": "27",
+       "abbr": "TB",
+       "name": "Tampa Bay Buccaneers",
+       "score": "33",
+       "winner": true,
+       "q": [
+        "0",
+        "14",
+        "7",
+        "12"
+       ]
+      },
+      "venue": "M&T Bank Stadium, Baltimore"
+     },
+     {
+      "id": "401873085",
+      "date": "2026-11-29T18:00Z",
+      "week": 12,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "34",
+       "abbr": "HOU",
+       "name": "Houston Texans",
+       "score": "26",
+       "winner": true,
+       "q": [
+        "3",
+        "3",
+        "7",
+        "10",
+        "3"
+       ]
+      },
+      "away": {
+       "id": "33",
+       "abbr": "BAL",
+       "name": "Baltimore Ravens",
+       "score": "23",
+       "winner": false,
+       "q": [
+        "7",
+        "6",
+        "7",
+        "3",
+        "0"
+       ]
+      },
+      "venue": "Reliant Stadium, Houston"
+     },
+     {
+      "id": "401873068",
+      "date": "2026-11-22T18:00Z",
+      "week": 11,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "29",
+       "abbr": "CAR",
+       "name": "Carolina Panthers",
+       "score": "35",
+       "winner": true,
+       "q": [
+        "7",
+        "15",
+        "10",
+        "3"
+       ]
+      },
+      "away": {
+       "id": "33",
+       "abbr": "BAL",
+       "name": "Baltimore Ravens",
+       "score": "33",
+       "winner": false,
+       "q": [
+        "12",
+        "14",
+        "0",
+        "7"
+       ]
+      },
+      "venue": "Bank of America Stadium, Charlotte"
+     },
+     {
+      "id": "401873065",
+      "date": "2026-11-17T01:15Z",
+      "week": 10,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "33",
+       "abbr": "BAL",
+       "name": "Baltimore Ravens",
+       "score": "20",
+       "winner": false,
+       "q": [
+        "0",
+        "10",
+        "3",
+        "7"
+       ]
+      },
+      "away": {
+       "id": "24",
+       "abbr": "LAC",
+       "name": "Los Angeles Chargers",
+       "score": "23",
+       "winner": true,
+       "q": [
+        "10",
+        "7",
+        "3",
+        "3"
+       ]
+      },
+      "venue": "M&T Bank Stadium, Baltimore"
+     },
+     {
+      "id": "401873037",
+      "date": "2026-11-06T01:15Z",
+      "week": 9,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "33",
+       "abbr": "BAL",
+       "name": "Baltimore Ravens",
+       "score": "10",
+       "winner": false,
+       "q": [
+        "3",
+        "0",
+        "0",
+        "7"
+       ]
+      },
+      "away": {
+       "id": "30",
+       "abbr": "JAX",
+       "name": "Jacksonville Jaguars",
+       "score": "33",
+       "winner": true,
+       "q": [
+        "10",
+        "7",
+        "3",
+        "13"
+       ]
+      },
+      "venue": "M&T Bank Stadium, Baltimore"
+     },
+     {
+      "id": "401873026",
+      "date": "2026-11-01T18:00Z",
+      "week": 8,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "2",
+       "abbr": "BUF",
+       "name": "Buffalo Bills",
+       "score": "36",
+       "winner": true,
+       "q": [
+        "10",
+        "6",
+        "7",
+        "13"
+       ]
+      },
+      "away": {
+       "id": "33",
+       "abbr": "BAL",
+       "name": "Baltimore Ravens",
+       "score": "10",
+       "winner": false,
+       "q": [
+        "7",
+        "0",
+        "3",
+        "0"
+       ]
+      },
+      "venue": "Highmark Stadium, Orchard Park"
+     },
+     {
+      "id": "401873012",
+      "date": "2026-10-25T17:00Z",
+      "week": 7,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "33",
+       "abbr": "BAL",
+       "name": "Baltimore Ravens",
+       "score": "13",
+       "winner": false,
+       "q": [
+        "7",
+        "6",
+        "0",
+        "0"
+       ]
+      },
+      "away": {
+       "id": "4",
+       "abbr": "CIN",
+       "name": "Cincinnati Bengals",
+       "score": "35",
+       "winner": true,
+       "q": [
+        "0",
+        "0",
+        "14",
+        "21"
+       ]
+      },
+      "venue": "M&T Bank Stadium, Baltimore"
+     },
+     {
+      "id": "401872997",
+      "date": "2026-10-18T17:00Z",
+      "week": 6,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "5",
+       "abbr": "CLE",
+       "name": "Cleveland Browns",
+       "score": "13",
+       "winner": true,
+       "q": [
+        "0",
+        "0",
+        "3",
+        "10"
+       ]
+      },
+      "away": {
+       "id": "33",
+       "abbr": "BAL",
+       "name": "Baltimore Ravens",
+       "score": "10",
+       "winner": false,
+       "q": [
+        "10",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      "venue": "Huntington Bank Field, Cleveland"
+     },
+     {
+      "id": "401872993",
+      "date": "2026-10-12T00:20Z",
+      "week": 5,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "1",
+       "abbr": "ATL",
+       "name": "Atlanta Falcons",
+       "score": "23",
+       "winner": false,
+       "q": [
+        "7",
+        "7",
+        "3",
+        "6",
+        "0"
+       ]
+      },
+      "away": {
+       "id": "33",
+       "abbr": "BAL",
+       "name": "Baltimore Ravens",
+       "score": "30",
+       "winner": true,
+       "q": [
+        "3",
+        "6",
+        "6",
+        "8",
+        "7"
+       ]
+      },
+      "venue": "Mercedes-Benz Stadium, Atlanta"
+     }
+    ],
+    "next": {
+     "id": "401873149",
+     "date": "2026-12-27T18:00Z",
+     "week": 16,
+     "season": "2026",
+     "type": "reg",
+     "stype": 2,
+     "completed": false,
+     "timeValid": true,
+     "home": {
+      "id": "33",
+      "abbr": "BAL",
+      "name": "Baltimore Ravens",
+      "score": null,
+      "winner": false,
+      "q": null
+     },
+     "away": {
+      "id": "5",
+      "abbr": "CLE",
+      "name": "Cleveland Browns",
+      "score": null,
+      "winner": false,
+      "q": null
+     },
+     "venue": "M&T Bank Stadium, Baltimore"
+    }
+   },
    "BUF": {
     "id": "2",
     "abbr": "BUF",
@@ -3950,428 +4372,6 @@
      "venue": "Mercedes-Benz Stadium, Atlanta"
     }
    },
-   "BAL": {
-    "id": "33",
-    "abbr": "BAL",
-    "name": "Baltimore Ravens",
-    "short": "Ravens",
-    "location": "Baltimore",
-    "color": "29126f",
-    "alt": "000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-    "standing": "12th in American Football Conference",
-    "record": {
-     "total": "4-9-1",
-     "home": "1-5",
-     "road": "3-4-1"
-    },
-    "venue": "M&T Bank Stadium, Baltimore, MD",
-    "last10": [
-     {
-      "id": "401873128",
-      "date": "2026-12-20T18:00Z",
-      "week": 15,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "23",
-       "abbr": "PIT",
-       "name": "Pittsburgh Steelers",
-       "score": "13",
-       "winner": false,
-       "q": [
-        "0",
-        "10",
-        "0",
-        "3",
-        "0"
-       ]
-      },
-      "away": {
-       "id": "33",
-       "abbr": "BAL",
-       "name": "Baltimore Ravens",
-       "score": "13",
-       "winner": false,
-       "q": [
-        "0",
-        "7",
-        "0",
-        "6",
-        "0"
-       ]
-      },
-      "venue": "Acrisure Stadium, Pittsburgh"
-     },
-     {
-      "id": "401873116",
-      "date": "2026-12-13T18:00Z",
-      "week": 14,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "33",
-       "abbr": "BAL",
-       "name": "Baltimore Ravens",
-       "score": "32",
-       "winner": false,
-       "q": [
-        "9",
-        "7",
-        "0",
-        "16"
-       ]
-      },
-      "away": {
-       "id": "27",
-       "abbr": "TB",
-       "name": "Tampa Bay Buccaneers",
-       "score": "33",
-       "winner": true,
-       "q": [
-        "0",
-        "14",
-        "7",
-        "12"
-       ]
-      },
-      "venue": "M&T Bank Stadium, Baltimore"
-     },
-     {
-      "id": "401873085",
-      "date": "2026-11-29T18:00Z",
-      "week": 12,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "34",
-       "abbr": "HOU",
-       "name": "Houston Texans",
-       "score": "26",
-       "winner": true,
-       "q": [
-        "3",
-        "3",
-        "7",
-        "10",
-        "3"
-       ]
-      },
-      "away": {
-       "id": "33",
-       "abbr": "BAL",
-       "name": "Baltimore Ravens",
-       "score": "23",
-       "winner": false,
-       "q": [
-        "7",
-        "6",
-        "7",
-        "3",
-        "0"
-       ]
-      },
-      "venue": "Reliant Stadium, Houston"
-     },
-     {
-      "id": "401873068",
-      "date": "2026-11-22T18:00Z",
-      "week": 11,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "29",
-       "abbr": "CAR",
-       "name": "Carolina Panthers",
-       "score": "35",
-       "winner": true,
-       "q": [
-        "7",
-        "15",
-        "10",
-        "3"
-       ]
-      },
-      "away": {
-       "id": "33",
-       "abbr": "BAL",
-       "name": "Baltimore Ravens",
-       "score": "33",
-       "winner": false,
-       "q": [
-        "12",
-        "14",
-        "0",
-        "7"
-       ]
-      },
-      "venue": "Bank of America Stadium, Charlotte"
-     },
-     {
-      "id": "401873065",
-      "date": "2026-11-17T01:15Z",
-      "week": 10,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "33",
-       "abbr": "BAL",
-       "name": "Baltimore Ravens",
-       "score": "20",
-       "winner": false,
-       "q": [
-        "0",
-        "10",
-        "3",
-        "7"
-       ]
-      },
-      "away": {
-       "id": "24",
-       "abbr": "LAC",
-       "name": "Los Angeles Chargers",
-       "score": "23",
-       "winner": true,
-       "q": [
-        "10",
-        "7",
-        "3",
-        "3"
-       ]
-      },
-      "venue": "M&T Bank Stadium, Baltimore"
-     },
-     {
-      "id": "401873037",
-      "date": "2026-11-06T01:15Z",
-      "week": 9,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "33",
-       "abbr": "BAL",
-       "name": "Baltimore Ravens",
-       "score": "10",
-       "winner": false,
-       "q": [
-        "3",
-        "0",
-        "0",
-        "7"
-       ]
-      },
-      "away": {
-       "id": "30",
-       "abbr": "JAX",
-       "name": "Jacksonville Jaguars",
-       "score": "33",
-       "winner": true,
-       "q": [
-        "10",
-        "7",
-        "3",
-        "13"
-       ]
-      },
-      "venue": "M&T Bank Stadium, Baltimore"
-     },
-     {
-      "id": "401873026",
-      "date": "2026-11-01T18:00Z",
-      "week": 8,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "2",
-       "abbr": "BUF",
-       "name": "Buffalo Bills",
-       "score": "36",
-       "winner": true,
-       "q": [
-        "10",
-        "6",
-        "7",
-        "13"
-       ]
-      },
-      "away": {
-       "id": "33",
-       "abbr": "BAL",
-       "name": "Baltimore Ravens",
-       "score": "10",
-       "winner": false,
-       "q": [
-        "7",
-        "0",
-        "3",
-        "0"
-       ]
-      },
-      "venue": "Highmark Stadium, Orchard Park"
-     },
-     {
-      "id": "401873012",
-      "date": "2026-10-25T17:00Z",
-      "week": 7,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "33",
-       "abbr": "BAL",
-       "name": "Baltimore Ravens",
-       "score": "13",
-       "winner": false,
-       "q": [
-        "7",
-        "6",
-        "0",
-        "0"
-       ]
-      },
-      "away": {
-       "id": "4",
-       "abbr": "CIN",
-       "name": "Cincinnati Bengals",
-       "score": "35",
-       "winner": true,
-       "q": [
-        "0",
-        "0",
-        "14",
-        "21"
-       ]
-      },
-      "venue": "M&T Bank Stadium, Baltimore"
-     },
-     {
-      "id": "401872997",
-      "date": "2026-10-18T17:00Z",
-      "week": 6,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "5",
-       "abbr": "CLE",
-       "name": "Cleveland Browns",
-       "score": "13",
-       "winner": true,
-       "q": [
-        "0",
-        "0",
-        "3",
-        "10"
-       ]
-      },
-      "away": {
-       "id": "33",
-       "abbr": "BAL",
-       "name": "Baltimore Ravens",
-       "score": "10",
-       "winner": false,
-       "q": [
-        "10",
-        "0",
-        "0",
-        "0"
-       ]
-      },
-      "venue": "Huntington Bank Field, Cleveland"
-     },
-     {
-      "id": "401872993",
-      "date": "2026-10-12T00:20Z",
-      "week": 5,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "1",
-       "abbr": "ATL",
-       "name": "Atlanta Falcons",
-       "score": "23",
-       "winner": false,
-       "q": [
-        "7",
-        "7",
-        "3",
-        "6",
-        "0"
-       ]
-      },
-      "away": {
-       "id": "33",
-       "abbr": "BAL",
-       "name": "Baltimore Ravens",
-       "score": "30",
-       "winner": true,
-       "q": [
-        "3",
-        "6",
-        "6",
-        "8",
-        "7"
-       ]
-      },
-      "venue": "Mercedes-Benz Stadium, Atlanta"
-     }
-    ],
-    "next": {
-     "id": "401873149",
-     "date": "2026-12-27T18:00Z",
-     "week": 16,
-     "season": "2026",
-     "type": "reg",
-     "stype": 2,
-     "completed": false,
-     "timeValid": true,
-     "home": {
-      "id": "33",
-      "abbr": "BAL",
-      "name": "Baltimore Ravens",
-      "score": null,
-      "winner": false,
-      "q": null
-     },
-     "away": {
-      "id": "5",
-      "abbr": "CLE",
-      "name": "Cleveland Browns",
-      "score": null,
-      "winner": false,
-      "q": null
-     },
-     "venue": "M&T Bank Stadium, Baltimore"
-    }
-   },
    "CHI": {
     "id": "3",
     "abbr": "CHI",
@@ -4799,12 +4799,49 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
     "standing": "4th in American Football Conference",
     "record": {
-     "total": "9-5",
+     "total": "10-5",
      "home": "5-1",
-     "road": "4-4"
+     "road": "5-4"
     },
     "venue": "Paycor Stadium, Cincinnati, OH",
     "last10": [
+     {
+      "id": "401873145",
+      "date": "2026-12-26T21:30Z",
+      "week": 16,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "11",
+       "abbr": "IND",
+       "name": "Indianapolis Colts",
+       "score": "23",
+       "winner": false,
+       "q": [
+        "6",
+        "10",
+        "0",
+        "7"
+       ]
+      },
+      "away": {
+       "id": "4",
+       "abbr": "CIN",
+       "name": "Cincinnati Bengals",
+       "score": "41",
+       "winner": true,
+       "q": [
+        "7",
+        "13",
+        "14",
+        "7"
+       ]
+      },
+      "venue": "Lucas Oil Stadium, Indianapolis"
+     },
      {
       "id": "401873129",
       "date": "2026-12-20T18:00Z",
@@ -5139,63 +5176,18 @@
        ]
       },
       "venue": "M&T Bank Stadium, Baltimore"
-     },
-     {
-      "id": "401872982",
-      "date": "2026-10-11T17:00Z",
-      "week": 5,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "15",
-       "abbr": "MIA",
-       "name": "Miami Dolphins",
-       "score": "24",
-       "winner": false,
-       "q": [
-        "7",
-        "0",
-        "3",
-        "14"
-       ]
-      },
-      "away": {
-       "id": "4",
-       "abbr": "CIN",
-       "name": "Cincinnati Bengals",
-       "score": "31",
-       "winner": true,
-       "q": [
-        "7",
-        "14",
-        "7",
-        "3"
-       ]
-      },
-      "venue": "Hard Rock Stadium, Miami Gardens"
      }
     ],
     "next": {
-     "id": "401873145",
-     "date": "2026-12-26T21:30Z",
-     "week": 16,
+     "id": "401873156",
+     "date": "2027-01-01T01:15Z",
+     "week": 17,
      "season": "2026",
      "type": "reg",
      "stype": 2,
      "completed": false,
      "timeValid": true,
      "home": {
-      "id": "11",
-      "abbr": "IND",
-      "name": "Indianapolis Colts",
-      "score": null,
-      "winner": false,
-      "q": null
-     },
-     "away": {
       "id": "4",
       "abbr": "CIN",
       "name": "Cincinnati Bengals",
@@ -5203,7 +5195,15 @@
       "winner": false,
       "q": null
      },
-     "venue": "Lucas Oil Stadium, Indianapolis"
+     "away": {
+      "id": "33",
+      "abbr": "BAL",
+      "name": "Baltimore Ravens",
+      "score": null,
+      "winner": false,
+      "q": null
+     },
+     "venue": "Paycor Stadium, Cincinnati"
     }
    },
    "CAR": {
@@ -6458,6 +6458,422 @@
      "venue": "AT&T Stadium, Arlington"
     }
    },
+   "DET": {
+    "id": "8",
+    "abbr": "DET",
+    "name": "Detroit Lions",
+    "short": "Lions",
+    "location": "Detroit",
+    "color": "0076b6",
+    "alt": "bbbbbb",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+    "standing": "5th in National Football Conference",
+    "record": {
+     "total": "11-3",
+     "home": "7-1",
+     "road": "4-2"
+    },
+    "venue": "Ford Field, Detroit, MI",
+    "last10": [
+     {
+      "id": "401873138",
+      "date": "2026-12-21T01:20Z",
+      "week": 15,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "16",
+       "abbr": "MIN",
+       "name": "Minnesota Vikings",
+       "score": "24",
+       "winner": false,
+       "q": [
+        "7",
+        "3",
+        "7",
+        "7"
+       ]
+      },
+      "away": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Lions",
+       "score": "27",
+       "winner": true,
+       "q": [
+        "3",
+        "7",
+        "7",
+        "10"
+       ]
+      },
+      "venue": "U.S. Bank Stadium, Minneapolis"
+     },
+     {
+      "id": "401873117",
+      "date": "2026-12-13T18:00Z",
+      "week": 14,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Lions",
+       "score": "31",
+       "winner": true,
+       "q": [
+        "7",
+        "10",
+        "14",
+        "0"
+       ]
+      },
+      "away": {
+       "id": "10",
+       "abbr": "TEN",
+       "name": "Tennessee Titans",
+       "score": "24",
+       "winner": false,
+       "q": [
+        "0",
+        "10",
+        "0",
+        "14"
+       ]
+      },
+      "venue": "Ford Field, Detroit"
+     },
+     {
+      "id": "401873098",
+      "date": "2026-12-06T18:00Z",
+      "week": 13,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "1",
+       "abbr": "ATL",
+       "name": "Atlanta Falcons",
+       "score": "12",
+       "winner": false,
+       "q": [
+        "2",
+        "0",
+        "0",
+        "10"
+       ]
+      },
+      "away": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Lions",
+       "score": "20",
+       "winner": true,
+       "q": [
+        "7",
+        "0",
+        "7",
+        "6"
+       ]
+      },
+      "venue": "Mercedes-Benz Stadium, Atlanta"
+     },
+     {
+      "id": "401873081",
+      "date": "2026-11-26T18:00Z",
+      "week": 12,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Lions",
+       "score": "35",
+       "winner": false,
+       "q": [
+        "3",
+        "16",
+        "7",
+        "9"
+       ]
+      },
+      "away": {
+       "id": "3",
+       "abbr": "CHI",
+       "name": "Chicago Bears",
+       "score": "39",
+       "winner": true,
+       "q": [
+        "0",
+        "10",
+        "14",
+        "15"
+       ]
+      },
+      "venue": "Ford Field, Detroit"
+     },
+     {
+      "id": "401873072",
+      "date": "2026-11-22T18:00Z",
+      "week": 11,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Lions",
+       "score": "31",
+       "winner": true,
+       "q": [
+        "0",
+        "10",
+        "7",
+        "14"
+       ]
+      },
+      "away": {
+       "id": "27",
+       "abbr": "TB",
+       "name": "Tampa Bay Buccaneers",
+       "score": "21",
+       "winner": false,
+       "q": [
+        "0",
+        "7",
+        "7",
+        "7"
+       ]
+      },
+      "venue": "Ford Field, Detroit"
+     },
+     {
+      "id": "401873053",
+      "date": "2026-11-15T14:30Z",
+      "week": 10,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Lions",
+       "score": "35",
+       "winner": true,
+       "q": [
+        "7",
+        "14",
+        "7",
+        "7"
+       ]
+      },
+      "away": {
+       "id": "17",
+       "abbr": "NE",
+       "name": "New England Patriots",
+       "score": "10",
+       "winner": false,
+       "q": [
+        "3",
+        "0",
+        "0",
+        "7"
+       ]
+      },
+      "venue": "FC Bayern Munich Stadium, Munich"
+     },
+     {
+      "id": "401873042",
+      "date": "2026-11-08T18:00Z",
+      "week": 9,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "15",
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "score": "9",
+       "winner": false,
+       "q": [
+        "3",
+        "0",
+        "3",
+        "3"
+       ]
+      },
+      "away": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Lions",
+       "score": "19",
+       "winner": true,
+       "q": [
+        "3",
+        "3",
+        "10",
+        "3"
+       ]
+      },
+      "venue": "Hard Rock Stadium, Miami Gardens"
+     },
+     {
+      "id": "401873030",
+      "date": "2026-11-01T18:00Z",
+      "week": 8,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Lions",
+       "score": "19",
+       "winner": true,
+       "q": [
+        "3",
+        "3",
+        "6",
+        "7"
+       ]
+      },
+      "away": {
+       "id": "16",
+       "abbr": "MIN",
+       "name": "Minnesota Vikings",
+       "score": "15",
+       "winner": false,
+       "q": [
+        "0",
+        "7",
+        "0",
+        "8"
+       ]
+      },
+      "venue": "Ford Field, Detroit"
+     },
+     {
+      "id": "401873020",
+      "date": "2026-10-25T20:25Z",
+      "week": 7,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Lions",
+       "score": "20",
+       "winner": true,
+       "q": [
+        "7",
+        "3",
+        "7",
+        "3"
+       ]
+      },
+      "away": {
+       "id": "9",
+       "abbr": "GB",
+       "name": "Green Bay Packers",
+       "score": "17",
+       "winner": false,
+       "q": [
+        "7",
+        "0",
+        "7",
+        "3"
+       ]
+      },
+      "venue": "Ford Field, Detroit"
+     },
+     {
+      "id": "401872991",
+      "date": "2026-10-11T20:25Z",
+      "week": 5,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "22",
+       "abbr": "ARI",
+       "name": "Arizona Cardinals",
+       "score": "21",
+       "winner": false,
+       "q": [
+        "7",
+        "0",
+        "7",
+        "7"
+       ]
+      },
+      "away": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Lions",
+       "score": "45",
+       "winner": true,
+       "q": [
+        "0",
+        "24",
+        "14",
+        "7"
+       ]
+      },
+      "venue": "State Farm Stadium, Glendale"
+     }
+    ],
+    "next": {
+     "id": "401873155",
+     "date": "2026-12-29T01:15Z",
+     "week": 16,
+     "season": "2026",
+     "type": "reg",
+     "stype": 2,
+     "completed": false,
+     "timeValid": true,
+     "home": {
+      "id": "8",
+      "abbr": "DET",
+      "name": "Detroit Lions",
+      "score": null,
+      "winner": false,
+      "q": null
+     },
+     "away": {
+      "id": "19",
+      "abbr": "NYG",
+      "name": "New York Giants",
+      "score": null,
+      "winner": false,
+      "q": null
+     },
+     "venue": "Ford Field, Detroit"
+    }
+   },
    "DEN": {
     "id": "7",
     "abbr": "DEN",
@@ -6874,422 +7290,6 @@
       "q": null
      },
      "venue": "Gillette Stadium, Foxborough"
-    }
-   },
-   "DET": {
-    "id": "8",
-    "abbr": "DET",
-    "name": "Detroit Lions",
-    "short": "Lions",
-    "location": "Detroit",
-    "color": "0076b6",
-    "alt": "bbbbbb",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-    "standing": "5th in National Football Conference",
-    "record": {
-     "total": "11-3",
-     "home": "7-1",
-     "road": "4-2"
-    },
-    "venue": "Ford Field, Detroit, MI",
-    "last10": [
-     {
-      "id": "401873138",
-      "date": "2026-12-21T01:20Z",
-      "week": 15,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "16",
-       "abbr": "MIN",
-       "name": "Minnesota Vikings",
-       "score": "24",
-       "winner": false,
-       "q": [
-        "7",
-        "3",
-        "7",
-        "7"
-       ]
-      },
-      "away": {
-       "id": "8",
-       "abbr": "DET",
-       "name": "Detroit Lions",
-       "score": "27",
-       "winner": true,
-       "q": [
-        "3",
-        "7",
-        "7",
-        "10"
-       ]
-      },
-      "venue": "U.S. Bank Stadium, Minneapolis"
-     },
-     {
-      "id": "401873117",
-      "date": "2026-12-13T18:00Z",
-      "week": 14,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "8",
-       "abbr": "DET",
-       "name": "Detroit Lions",
-       "score": "31",
-       "winner": true,
-       "q": [
-        "7",
-        "10",
-        "14",
-        "0"
-       ]
-      },
-      "away": {
-       "id": "10",
-       "abbr": "TEN",
-       "name": "Tennessee Titans",
-       "score": "24",
-       "winner": false,
-       "q": [
-        "0",
-        "10",
-        "0",
-        "14"
-       ]
-      },
-      "venue": "Ford Field, Detroit"
-     },
-     {
-      "id": "401873098",
-      "date": "2026-12-06T18:00Z",
-      "week": 13,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "1",
-       "abbr": "ATL",
-       "name": "Atlanta Falcons",
-       "score": "12",
-       "winner": false,
-       "q": [
-        "2",
-        "0",
-        "0",
-        "10"
-       ]
-      },
-      "away": {
-       "id": "8",
-       "abbr": "DET",
-       "name": "Detroit Lions",
-       "score": "20",
-       "winner": true,
-       "q": [
-        "7",
-        "0",
-        "7",
-        "6"
-       ]
-      },
-      "venue": "Mercedes-Benz Stadium, Atlanta"
-     },
-     {
-      "id": "401873081",
-      "date": "2026-11-26T18:00Z",
-      "week": 12,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "8",
-       "abbr": "DET",
-       "name": "Detroit Lions",
-       "score": "35",
-       "winner": false,
-       "q": [
-        "3",
-        "16",
-        "7",
-        "9"
-       ]
-      },
-      "away": {
-       "id": "3",
-       "abbr": "CHI",
-       "name": "Chicago Bears",
-       "score": "39",
-       "winner": true,
-       "q": [
-        "0",
-        "10",
-        "14",
-        "15"
-       ]
-      },
-      "venue": "Ford Field, Detroit"
-     },
-     {
-      "id": "401873072",
-      "date": "2026-11-22T18:00Z",
-      "week": 11,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "8",
-       "abbr": "DET",
-       "name": "Detroit Lions",
-       "score": "31",
-       "winner": true,
-       "q": [
-        "0",
-        "10",
-        "7",
-        "14"
-       ]
-      },
-      "away": {
-       "id": "27",
-       "abbr": "TB",
-       "name": "Tampa Bay Buccaneers",
-       "score": "21",
-       "winner": false,
-       "q": [
-        "0",
-        "7",
-        "7",
-        "7"
-       ]
-      },
-      "venue": "Ford Field, Detroit"
-     },
-     {
-      "id": "401873053",
-      "date": "2026-11-15T14:30Z",
-      "week": 10,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "8",
-       "abbr": "DET",
-       "name": "Detroit Lions",
-       "score": "35",
-       "winner": true,
-       "q": [
-        "7",
-        "14",
-        "7",
-        "7"
-       ]
-      },
-      "away": {
-       "id": "17",
-       "abbr": "NE",
-       "name": "New England Patriots",
-       "score": "10",
-       "winner": false,
-       "q": [
-        "3",
-        "0",
-        "0",
-        "7"
-       ]
-      },
-      "venue": "FC Bayern Munich Stadium, Munich"
-     },
-     {
-      "id": "401873042",
-      "date": "2026-11-08T18:00Z",
-      "week": 9,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "15",
-       "abbr": "MIA",
-       "name": "Miami Dolphins",
-       "score": "9",
-       "winner": false,
-       "q": [
-        "3",
-        "0",
-        "3",
-        "3"
-       ]
-      },
-      "away": {
-       "id": "8",
-       "abbr": "DET",
-       "name": "Detroit Lions",
-       "score": "19",
-       "winner": true,
-       "q": [
-        "3",
-        "3",
-        "10",
-        "3"
-       ]
-      },
-      "venue": "Hard Rock Stadium, Miami Gardens"
-     },
-     {
-      "id": "401873030",
-      "date": "2026-11-01T18:00Z",
-      "week": 8,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "8",
-       "abbr": "DET",
-       "name": "Detroit Lions",
-       "score": "19",
-       "winner": true,
-       "q": [
-        "3",
-        "3",
-        "6",
-        "7"
-       ]
-      },
-      "away": {
-       "id": "16",
-       "abbr": "MIN",
-       "name": "Minnesota Vikings",
-       "score": "15",
-       "winner": false,
-       "q": [
-        "0",
-        "7",
-        "0",
-        "8"
-       ]
-      },
-      "venue": "Ford Field, Detroit"
-     },
-     {
-      "id": "401873020",
-      "date": "2026-10-25T20:25Z",
-      "week": 7,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "8",
-       "abbr": "DET",
-       "name": "Detroit Lions",
-       "score": "20",
-       "winner": true,
-       "q": [
-        "7",
-        "3",
-        "7",
-        "3"
-       ]
-      },
-      "away": {
-       "id": "9",
-       "abbr": "GB",
-       "name": "Green Bay Packers",
-       "score": "17",
-       "winner": false,
-       "q": [
-        "7",
-        "0",
-        "7",
-        "3"
-       ]
-      },
-      "venue": "Ford Field, Detroit"
-     },
-     {
-      "id": "401872991",
-      "date": "2026-10-11T20:25Z",
-      "week": 5,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "22",
-       "abbr": "ARI",
-       "name": "Arizona Cardinals",
-       "score": "21",
-       "winner": false,
-       "q": [
-        "7",
-        "0",
-        "7",
-        "7"
-       ]
-      },
-      "away": {
-       "id": "8",
-       "abbr": "DET",
-       "name": "Detroit Lions",
-       "score": "45",
-       "winner": true,
-       "q": [
-        "0",
-        "24",
-        "14",
-        "7"
-       ]
-      },
-      "venue": "State Farm Stadium, Glendale"
-     }
-    ],
-    "next": {
-     "id": "401873155",
-     "date": "2026-12-29T01:15Z",
-     "week": 16,
-     "season": "2026",
-     "type": "reg",
-     "stype": 2,
-     "completed": false,
-     "timeValid": true,
-     "home": {
-      "id": "8",
-      "abbr": "DET",
-      "name": "Detroit Lions",
-      "score": null,
-      "winner": false,
-      "q": null
-     },
-     "away": {
-      "id": "19",
-      "abbr": "NYG",
-      "name": "New York Giants",
-      "score": null,
-      "winner": false,
-      "q": null
-     },
-     "venue": "Ford Field, Detroit"
     }
    },
    "GB": {
@@ -8141,12 +8141,49 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
     "standing": "13th in American Football Conference",
     "record": {
-     "total": "4-10",
-     "home": "2-4",
+     "total": "4-11",
+     "home": "2-5",
      "road": "2-6"
     },
     "venue": "Lucas Oil Stadium, Indianapolis, IN",
     "last10": [
+     {
+      "id": "401873145",
+      "date": "2026-12-26T21:30Z",
+      "week": 16,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "11",
+       "abbr": "IND",
+       "name": "Indianapolis Colts",
+       "score": "23",
+       "winner": false,
+       "q": [
+        "6",
+        "10",
+        "0",
+        "7"
+       ]
+      },
+      "away": {
+       "id": "4",
+       "abbr": "CIN",
+       "name": "Cincinnati Bengals",
+       "score": "41",
+       "winner": true,
+       "q": [
+        "7",
+        "13",
+        "14",
+        "7"
+       ]
+      },
+      "venue": "Lucas Oil Stadium, Indianapolis"
+     },
      {
       "id": "401873131",
       "date": "2026-12-20T18:00Z",
@@ -8479,55 +8516,26 @@
        ]
       },
       "venue": "Lucas Oil Stadium, Indianapolis"
-     },
-     {
-      "id": "401872985",
-      "date": "2026-10-11T17:00Z",
-      "week": 5,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "23",
-       "abbr": "PIT",
-       "name": "Pittsburgh Steelers",
-       "score": "34",
-       "winner": true,
-       "q": [
-        "7",
-        "10",
-        "7",
-        "10"
-       ]
-      },
-      "away": {
-       "id": "11",
-       "abbr": "IND",
-       "name": "Indianapolis Colts",
-       "score": "22",
-       "winner": false,
-       "q": [
-        "6",
-        "7",
-        "6",
-        "3"
-       ]
-      },
-      "venue": "Acrisure Stadium, Pittsburgh"
      }
     ],
     "next": {
-     "id": "401873145",
-     "date": "2026-12-26T21:30Z",
-     "week": 16,
+     "id": "401873162",
+     "date": "2027-01-03T18:00Z",
+     "week": 17,
      "season": "2026",
      "type": "reg",
      "stype": 2,
      "completed": false,
      "timeValid": true,
      "home": {
+      "id": "5",
+      "abbr": "CLE",
+      "name": "Cleveland Browns",
+      "score": null,
+      "winner": false,
+      "q": null
+     },
+     "away": {
       "id": "11",
       "abbr": "IND",
       "name": "Indianapolis Colts",
@@ -8535,15 +8543,7 @@
       "winner": false,
       "q": null
      },
-     "away": {
-      "id": "4",
-      "abbr": "CIN",
-      "name": "Cincinnati Bengals",
-      "score": null,
-      "winner": false,
-      "q": null
-     },
-     "venue": "Lucas Oil Stadium, Indianapolis"
+     "venue": "Huntington Bank Field, Cleveland"
     }
    },
    "JAX": {
@@ -10210,422 +10210,6 @@
      "venue": "Hard Rock Stadium, Miami Gardens"
     }
    },
-   "MIA": {
-    "id": "15",
-    "abbr": "MIA",
-    "name": "Miami Dolphins",
-    "short": "Dolphins",
-    "location": "Miami",
-    "color": "008e97",
-    "alt": "fc4c02",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
-    "standing": "4th in AFC East",
-    "record": {
-     "total": "1-13",
-     "home": "0-6",
-     "road": "1-7"
-    },
-    "venue": "Hard Rock Stadium, Miami Gardens, FL",
-    "last10": [
-     {
-      "id": "401873133",
-      "date": "2026-12-20T18:00Z",
-      "week": 15,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "9",
-       "abbr": "GB",
-       "name": "Green Bay Packers",
-       "score": "28",
-       "winner": true,
-       "q": [
-        "0",
-        "14",
-        "0",
-        "14"
-       ]
-      },
-      "away": {
-       "id": "15",
-       "abbr": "MIA",
-       "name": "Miami Dolphins",
-       "score": "7",
-       "winner": false,
-       "q": [
-        "0",
-        "7",
-        "0",
-        "0"
-       ]
-      },
-      "venue": "Lambeau Field, Green Bay"
-     },
-     {
-      "id": "401873111",
-      "date": "2026-12-13T18:00Z",
-      "week": 14,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "15",
-       "abbr": "MIA",
-       "name": "Miami Dolphins",
-       "score": "23",
-       "winner": false,
-       "q": [
-        "3",
-        "10",
-        "7",
-        "3"
-       ]
-      },
-      "away": {
-       "id": "3",
-       "abbr": "CHI",
-       "name": "Chicago Bears",
-       "score": "29",
-       "winner": true,
-       "q": [
-        "10",
-        "9",
-        "7",
-        "3"
-       ]
-      },
-      "venue": "Hard Rock Stadium, Miami Gardens"
-     },
-     {
-      "id": "401873103",
-      "date": "2026-12-06T21:05Z",
-      "week": 13,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "7",
-       "abbr": "DEN",
-       "name": "Denver Broncos",
-       "score": "41",
-       "winner": true,
-       "q": [
-        "6",
-        "14",
-        "14",
-        "7"
-       ]
-      },
-      "away": {
-       "id": "15",
-       "abbr": "MIA",
-       "name": "Miami Dolphins",
-       "score": "10",
-       "winner": false,
-       "q": [
-        "3",
-        "0",
-        "0",
-        "7"
-       ]
-      },
-      "venue": "Empower Field at Mile High, Denver"
-     },
-     {
-      "id": "401873089",
-      "date": "2026-11-29T18:00Z",
-      "week": 12,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "15",
-       "abbr": "MIA",
-       "name": "Miami Dolphins",
-       "score": "12",
-       "winner": false,
-       "q": [
-        "0",
-        "3",
-        "3",
-        "6"
-       ]
-      },
-      "away": {
-       "id": "20",
-       "abbr": "NYJ",
-       "name": "New York Jets",
-       "score": "23",
-       "winner": true,
-       "q": [
-        "3",
-        "14",
-        "0",
-        "6"
-       ]
-      },
-      "venue": "Hard Rock Stadium, Miami Gardens"
-     },
-     {
-      "id": "401873070",
-      "date": "2026-11-22T18:00Z",
-      "week": 11,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "2",
-       "abbr": "BUF",
-       "name": "Buffalo Bills",
-       "score": "26",
-       "winner": true,
-       "q": [
-        "6",
-        "14",
-        "0",
-        "6"
-       ]
-      },
-      "away": {
-       "id": "15",
-       "abbr": "MIA",
-       "name": "Miami Dolphins",
-       "score": "9",
-       "winner": false,
-       "q": [
-        "0",
-        "6",
-        "3",
-        "0"
-       ]
-      },
-      "venue": "Highmark Stadium, Orchard Park"
-     },
-     {
-      "id": "401873059",
-      "date": "2026-11-15T18:00Z",
-      "week": 10,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "11",
-       "abbr": "IND",
-       "name": "Indianapolis Colts",
-       "score": "24",
-       "winner": true,
-       "q": [
-        "0",
-        "14",
-        "10",
-        "0"
-       ]
-      },
-      "away": {
-       "id": "15",
-       "abbr": "MIA",
-       "name": "Miami Dolphins",
-       "score": "22",
-       "winner": false,
-       "q": [
-        "0",
-        "7",
-        "9",
-        "6"
-       ]
-      },
-      "venue": "Lucas Oil Stadium, Indianapolis"
-     },
-     {
-      "id": "401873042",
-      "date": "2026-11-08T18:00Z",
-      "week": 9,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "15",
-       "abbr": "MIA",
-       "name": "Miami Dolphins",
-       "score": "9",
-       "winner": false,
-       "q": [
-        "3",
-        "0",
-        "3",
-        "3"
-       ]
-      },
-      "away": {
-       "id": "8",
-       "abbr": "DET",
-       "name": "Detroit Lions",
-       "score": "19",
-       "winner": true,
-       "q": [
-        "3",
-        "3",
-        "10",
-        "3"
-       ]
-      },
-      "venue": "Hard Rock Stadium, Miami Gardens"
-     },
-     {
-      "id": "401873034",
-      "date": "2026-11-01T21:25Z",
-      "week": 8,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "15",
-       "abbr": "MIA",
-       "name": "Miami Dolphins",
-       "score": "19",
-       "winner": false,
-       "q": [
-        "3",
-        "10",
-        "0",
-        "6"
-       ]
-      },
-      "away": {
-       "id": "17",
-       "abbr": "NE",
-       "name": "New England Patriots",
-       "score": "24",
-       "winner": true,
-       "q": [
-        "3",
-        "0",
-        "14",
-        "7"
-       ]
-      },
-      "venue": "Hard Rock Stadium, Miami Gardens"
-     },
-     {
-      "id": "401873015",
-      "date": "2026-10-25T17:00Z",
-      "week": 7,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "20",
-       "abbr": "NYJ",
-       "name": "New York Jets",
-       "score": "25",
-       "winner": false,
-       "q": [
-        "7",
-        "0",
-        "7",
-        "11"
-       ]
-      },
-      "away": {
-       "id": "15",
-       "abbr": "MIA",
-       "name": "Miami Dolphins",
-       "score": "28",
-       "winner": true,
-       "q": [
-        "14",
-        "7",
-        "0",
-        "7"
-       ]
-      },
-      "venue": "MetLife Stadium, East Rutherford"
-     },
-     {
-      "id": "401872982",
-      "date": "2026-10-11T17:00Z",
-      "week": 5,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "15",
-       "abbr": "MIA",
-       "name": "Miami Dolphins",
-       "score": "24",
-       "winner": false,
-       "q": [
-        "7",
-        "0",
-        "3",
-        "14"
-       ]
-      },
-      "away": {
-       "id": "4",
-       "abbr": "CIN",
-       "name": "Cincinnati Bengals",
-       "score": "31",
-       "winner": true,
-       "q": [
-        "7",
-        "14",
-        "7",
-        "3"
-       ]
-      },
-      "venue": "Hard Rock Stadium, Miami Gardens"
-     }
-    ],
-    "next": {
-     "id": "401873150",
-     "date": "2026-12-27T18:00Z",
-     "week": 16,
-     "season": "2026",
-     "type": "reg",
-     "stype": 2,
-     "completed": false,
-     "timeValid": true,
-     "home": {
-      "id": "15",
-      "abbr": "MIA",
-      "name": "Miami Dolphins",
-      "score": null,
-      "winner": false,
-      "q": null
-     },
-     "away": {
-      "id": "24",
-      "abbr": "LAC",
-      "name": "Los Angeles Chargers",
-      "score": null,
-      "winner": false,
-      "q": null
-     },
-     "venue": "Hard Rock Stadium, Miami Gardens"
-    }
-   },
    "LAR": {
     "id": "14",
     "abbr": "LAR",
@@ -11042,6 +10626,422 @@
      "venue": "Raymond James Stadium, Tampa"
     }
    },
+   "MIA": {
+    "id": "15",
+    "abbr": "MIA",
+    "name": "Miami Dolphins",
+    "short": "Dolphins",
+    "location": "Miami",
+    "color": "008e97",
+    "alt": "fc4c02",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+    "standing": "4th in AFC East",
+    "record": {
+     "total": "1-13",
+     "home": "0-6",
+     "road": "1-7"
+    },
+    "venue": "Hard Rock Stadium, Miami Gardens, FL",
+    "last10": [
+     {
+      "id": "401873133",
+      "date": "2026-12-20T18:00Z",
+      "week": 15,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "9",
+       "abbr": "GB",
+       "name": "Green Bay Packers",
+       "score": "28",
+       "winner": true,
+       "q": [
+        "0",
+        "14",
+        "0",
+        "14"
+       ]
+      },
+      "away": {
+       "id": "15",
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "score": "7",
+       "winner": false,
+       "q": [
+        "0",
+        "7",
+        "0",
+        "0"
+       ]
+      },
+      "venue": "Lambeau Field, Green Bay"
+     },
+     {
+      "id": "401873111",
+      "date": "2026-12-13T18:00Z",
+      "week": 14,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "15",
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "score": "23",
+       "winner": false,
+       "q": [
+        "3",
+        "10",
+        "7",
+        "3"
+       ]
+      },
+      "away": {
+       "id": "3",
+       "abbr": "CHI",
+       "name": "Chicago Bears",
+       "score": "29",
+       "winner": true,
+       "q": [
+        "10",
+        "9",
+        "7",
+        "3"
+       ]
+      },
+      "venue": "Hard Rock Stadium, Miami Gardens"
+     },
+     {
+      "id": "401873103",
+      "date": "2026-12-06T21:05Z",
+      "week": 13,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "7",
+       "abbr": "DEN",
+       "name": "Denver Broncos",
+       "score": "41",
+       "winner": true,
+       "q": [
+        "6",
+        "14",
+        "14",
+        "7"
+       ]
+      },
+      "away": {
+       "id": "15",
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "score": "10",
+       "winner": false,
+       "q": [
+        "3",
+        "0",
+        "0",
+        "7"
+       ]
+      },
+      "venue": "Empower Field at Mile High, Denver"
+     },
+     {
+      "id": "401873089",
+      "date": "2026-11-29T18:00Z",
+      "week": 12,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "15",
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "score": "12",
+       "winner": false,
+       "q": [
+        "0",
+        "3",
+        "3",
+        "6"
+       ]
+      },
+      "away": {
+       "id": "20",
+       "abbr": "NYJ",
+       "name": "New York Jets",
+       "score": "23",
+       "winner": true,
+       "q": [
+        "3",
+        "14",
+        "0",
+        "6"
+       ]
+      },
+      "venue": "Hard Rock Stadium, Miami Gardens"
+     },
+     {
+      "id": "401873070",
+      "date": "2026-11-22T18:00Z",
+      "week": 11,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "2",
+       "abbr": "BUF",
+       "name": "Buffalo Bills",
+       "score": "26",
+       "winner": true,
+       "q": [
+        "6",
+        "14",
+        "0",
+        "6"
+       ]
+      },
+      "away": {
+       "id": "15",
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "score": "9",
+       "winner": false,
+       "q": [
+        "0",
+        "6",
+        "3",
+        "0"
+       ]
+      },
+      "venue": "Highmark Stadium, Orchard Park"
+     },
+     {
+      "id": "401873059",
+      "date": "2026-11-15T18:00Z",
+      "week": 10,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "11",
+       "abbr": "IND",
+       "name": "Indianapolis Colts",
+       "score": "24",
+       "winner": true,
+       "q": [
+        "0",
+        "14",
+        "10",
+        "0"
+       ]
+      },
+      "away": {
+       "id": "15",
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "score": "22",
+       "winner": false,
+       "q": [
+        "0",
+        "7",
+        "9",
+        "6"
+       ]
+      },
+      "venue": "Lucas Oil Stadium, Indianapolis"
+     },
+     {
+      "id": "401873042",
+      "date": "2026-11-08T18:00Z",
+      "week": 9,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "15",
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "score": "9",
+       "winner": false,
+       "q": [
+        "3",
+        "0",
+        "3",
+        "3"
+       ]
+      },
+      "away": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Lions",
+       "score": "19",
+       "winner": true,
+       "q": [
+        "3",
+        "3",
+        "10",
+        "3"
+       ]
+      },
+      "venue": "Hard Rock Stadium, Miami Gardens"
+     },
+     {
+      "id": "401873034",
+      "date": "2026-11-01T21:25Z",
+      "week": 8,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "15",
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "score": "19",
+       "winner": false,
+       "q": [
+        "3",
+        "10",
+        "0",
+        "6"
+       ]
+      },
+      "away": {
+       "id": "17",
+       "abbr": "NE",
+       "name": "New England Patriots",
+       "score": "24",
+       "winner": true,
+       "q": [
+        "3",
+        "0",
+        "14",
+        "7"
+       ]
+      },
+      "venue": "Hard Rock Stadium, Miami Gardens"
+     },
+     {
+      "id": "401873015",
+      "date": "2026-10-25T17:00Z",
+      "week": 7,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "20",
+       "abbr": "NYJ",
+       "name": "New York Jets",
+       "score": "25",
+       "winner": false,
+       "q": [
+        "7",
+        "0",
+        "7",
+        "11"
+       ]
+      },
+      "away": {
+       "id": "15",
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "score": "28",
+       "winner": true,
+       "q": [
+        "14",
+        "7",
+        "0",
+        "7"
+       ]
+      },
+      "venue": "MetLife Stadium, East Rutherford"
+     },
+     {
+      "id": "401872982",
+      "date": "2026-10-11T17:00Z",
+      "week": 5,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "15",
+       "abbr": "MIA",
+       "name": "Miami Dolphins",
+       "score": "24",
+       "winner": false,
+       "q": [
+        "7",
+        "0",
+        "3",
+        "14"
+       ]
+      },
+      "away": {
+       "id": "4",
+       "abbr": "CIN",
+       "name": "Cincinnati Bengals",
+       "score": "31",
+       "winner": true,
+       "q": [
+        "7",
+        "14",
+        "7",
+        "3"
+       ]
+      },
+      "venue": "Hard Rock Stadium, Miami Gardens"
+     }
+    ],
+    "next": {
+     "id": "401873150",
+     "date": "2026-12-27T18:00Z",
+     "week": 16,
+     "season": "2026",
+     "type": "reg",
+     "stype": 2,
+     "completed": false,
+     "timeValid": true,
+     "home": {
+      "id": "15",
+      "abbr": "MIA",
+      "name": "Miami Dolphins",
+      "score": null,
+      "winner": false,
+      "q": null
+     },
+     "away": {
+      "id": "24",
+      "abbr": "LAC",
+      "name": "Los Angeles Chargers",
+      "score": null,
+      "winner": false,
+      "q": null
+     },
+     "venue": "Hard Rock Stadium, Miami Gardens"
+    }
+   },
    "MIN": {
     "id": "16",
     "abbr": "MIN",
@@ -11053,12 +11053,49 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
     "standing": "6th in National Football Conference",
     "record": {
-     "total": "10-4",
-     "home": "5-2",
+     "total": "10-5",
+     "home": "5-3",
      "road": "5-2"
     },
     "venue": "U.S. Bank Stadium, Minneapolis, MN",
     "last10": [
+     {
+      "id": "401873147",
+      "date": "2026-12-27T01:00Z",
+      "week": 16,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "16",
+       "abbr": "MIN",
+       "name": "Minnesota Vikings",
+       "score": "10",
+       "winner": false,
+       "q": [
+        "7",
+        "3",
+        "0",
+        "0"
+       ]
+      },
+      "away": {
+       "id": "28",
+       "abbr": "WSH",
+       "name": "Washington Commanders",
+       "score": "17",
+       "winner": true,
+       "q": [
+        "0",
+        "3",
+        "7",
+        "7"
+       ]
+      },
+      "venue": "U.S. Bank Stadium, Minneapolis"
+     },
      {
       "id": "401873138",
       "date": "2026-12-21T01:20Z",
@@ -11391,55 +11428,26 @@
        ]
       },
       "venue": "U.S. Bank Stadium, Minneapolis"
-     },
-     {
-      "id": "401872987",
-      "date": "2026-10-11T17:00Z",
-      "week": 5,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "18",
-       "abbr": "NO",
-       "name": "New Orleans Saints",
-       "score": "13",
-       "winner": false,
-       "q": [
-        "0",
-        "7",
-        "6",
-        "0"
-       ]
-      },
-      "away": {
-       "id": "16",
-       "abbr": "MIN",
-       "name": "Minnesota Vikings",
-       "score": "23",
-       "winner": true,
-       "q": [
-        "3",
-        "3",
-        "7",
-        "10"
-       ]
-      },
-      "venue": "Caesars Superdome, New Orleans"
      }
     ],
     "next": {
-     "id": "401873147",
-     "date": "2026-12-27T01:00Z",
-     "week": 16,
+     "id": "401873163",
+     "date": "2027-01-03T18:00Z",
+     "week": 17,
      "season": "2026",
      "type": "reg",
      "stype": 2,
      "completed": false,
      "timeValid": true,
      "home": {
+      "id": "20",
+      "abbr": "NYJ",
+      "name": "New York Jets",
+      "score": null,
+      "winner": false,
+      "q": null
+     },
+     "away": {
       "id": "16",
       "abbr": "MIN",
       "name": "Minnesota Vikings",
@@ -11447,15 +11455,7 @@
       "winner": false,
       "q": null
      },
-     "away": {
-      "id": "28",
-      "abbr": "WSH",
-      "name": "Washington Commanders",
-      "score": null,
-      "winner": false,
-      "q": null
-     },
-     "venue": "U.S. Bank Stadium, Minneapolis"
+     "venue": "MetLife Stadium, East Rutherford"
     }
    },
    "NE": {
@@ -14798,424 +14798,6 @@
      "venue": "Bank of America Stadium, Charlotte"
     }
    },
-   "TEN": {
-    "id": "10",
-    "abbr": "TEN",
-    "name": "Tennessee Titans",
-    "short": "Titans",
-    "location": "Tennessee",
-    "color": "4495d2",
-    "alt": "001532",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-    "standing": "14th in American Football Conference",
-    "record": {
-     "total": "3-11",
-     "home": "2-5",
-     "road": "1-6"
-    },
-    "venue": "Nissan Stadium, Nashville, TN",
-    "last10": [
-     {
-      "id": "401873131",
-      "date": "2026-12-20T18:00Z",
-      "week": 15,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "10",
-       "abbr": "TEN",
-       "name": "Tennessee Titans",
-       "score": "20",
-       "winner": true,
-       "q": [
-        "14",
-        "6",
-        "0",
-        "0"
-       ]
-      },
-      "away": {
-       "id": "11",
-       "abbr": "IND",
-       "name": "Indianapolis Colts",
-       "score": "14",
-       "winner": false,
-       "q": [
-        "0",
-        "7",
-        "7",
-        "0"
-       ]
-      },
-      "venue": "Nissan Stadium, Nashville"
-     },
-     {
-      "id": "401873117",
-      "date": "2026-12-13T18:00Z",
-      "week": 14,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "8",
-       "abbr": "DET",
-       "name": "Detroit Lions",
-       "score": "31",
-       "winner": true,
-       "q": [
-        "7",
-        "10",
-        "14",
-        "0"
-       ]
-      },
-      "away": {
-       "id": "10",
-       "abbr": "TEN",
-       "name": "Tennessee Titans",
-       "score": "24",
-       "winner": false,
-       "q": [
-        "0",
-        "10",
-        "0",
-        "14"
-       ]
-      },
-      "venue": "Ford Field, Detroit"
-     },
-     {
-      "id": "401873102",
-      "date": "2026-12-06T18:00Z",
-      "week": 13,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "10",
-       "abbr": "TEN",
-       "name": "Tennessee Titans",
-       "score": "27",
-       "winner": true,
-       "q": [
-        "10",
-        "3",
-        "7",
-        "7"
-       ]
-      },
-      "away": {
-       "id": "28",
-       "abbr": "WSH",
-       "name": "Washington Commanders",
-       "score": "20",
-       "winner": false,
-       "q": [
-        "0",
-        "3",
-        "7",
-        "10"
-       ]
-      },
-      "venue": "Nissan Stadium, Nashville"
-     },
-     {
-      "id": "401873090",
-      "date": "2026-11-29T18:00Z",
-      "week": 12,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "30",
-       "abbr": "JAX",
-       "name": "Jacksonville Jaguars",
-       "score": "37",
-       "winner": true,
-       "q": [
-        "7",
-        "21",
-        "3",
-        "6"
-       ]
-      },
-      "away": {
-       "id": "10",
-       "abbr": "TEN",
-       "name": "Tennessee Titans",
-       "score": "20",
-       "winner": false,
-       "q": [
-        "7",
-        "3",
-        "10",
-        "0"
-       ]
-      },
-      "venue": "EverBank Stadium, Jacksonville"
-     },
-     {
-      "id": "401873073",
-      "date": "2026-11-22T18:00Z",
-      "week": 11,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "6",
-       "abbr": "DAL",
-       "name": "Dallas Cowboys",
-       "score": "51",
-       "winner": true,
-       "q": [
-        "13",
-        "14",
-        "14",
-        "10"
-       ]
-      },
-      "away": {
-       "id": "10",
-       "abbr": "TEN",
-       "name": "Tennessee Titans",
-       "score": "30",
-       "winner": false,
-       "q": [
-        "3",
-        "6",
-        "14",
-        "7"
-       ]
-      },
-      "venue": "AT&T Stadium, Arlington"
-     },
-     {
-      "id": "401873057",
-      "date": "2026-11-15T18:00Z",
-      "week": 10,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "10",
-       "abbr": "TEN",
-       "name": "Tennessee Titans",
-       "score": "23",
-       "winner": false,
-       "q": [
-        "3",
-        "7",
-        "6",
-        "7"
-       ]
-      },
-      "away": {
-       "id": "30",
-       "abbr": "JAX",
-       "name": "Jacksonville Jaguars",
-       "score": "40",
-       "winner": true,
-       "q": [
-        "7",
-        "9",
-        "7",
-        "17"
-       ]
-      },
-      "venue": "Nissan Stadium, Nashville"
-     },
-     {
-      "id": "401873031",
-      "date": "2026-11-01T18:00Z",
-      "week": 8,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "4",
-       "abbr": "CIN",
-       "name": "Cincinnati Bengals",
-       "score": "43",
-       "winner": true,
-       "q": [
-        "0",
-        "14",
-        "9",
-        "13",
-        "7"
-       ]
-      },
-      "away": {
-       "id": "10",
-       "abbr": "TEN",
-       "name": "Tennessee Titans",
-       "score": "36",
-       "winner": false,
-       "q": [
-        "13",
-        "0",
-        "8",
-        "15",
-        "0"
-       ]
-      },
-      "venue": "Paycor Stadium, Cincinnati"
-     },
-     {
-      "id": "401873013",
-      "date": "2026-10-25T17:00Z",
-      "week": 7,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "10",
-       "abbr": "TEN",
-       "name": "Tennessee Titans",
-       "score": "24",
-       "winner": false,
-       "q": [
-        "14",
-        "0",
-        "0",
-        "10"
-       ]
-      },
-      "away": {
-       "id": "5",
-       "abbr": "CLE",
-       "name": "Cleveland Browns",
-       "score": "27",
-       "winner": true,
-       "q": [
-        "7",
-        "10",
-        "0",
-        "10"
-       ]
-      },
-      "venue": "Nissan Stadium, Nashville"
-     },
-     {
-      "id": "401873003",
-      "date": "2026-10-18T17:00Z",
-      "week": 6,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "11",
-       "abbr": "IND",
-       "name": "Indianapolis Colts",
-       "score": "20",
-       "winner": false,
-       "q": [
-        "0",
-        "13",
-        "0",
-        "7"
-       ]
-      },
-      "away": {
-       "id": "10",
-       "abbr": "TEN",
-       "name": "Tennessee Titans",
-       "score": "26",
-       "winner": true,
-       "q": [
-        "0",
-        "0",
-        "6",
-        "20"
-       ]
-      },
-      "venue": "Lucas Oil Stadium, Indianapolis"
-     },
-     {
-      "id": "401872984",
-      "date": "2026-10-11T17:00Z",
-      "week": 5,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "10",
-       "abbr": "TEN",
-       "name": "Tennessee Titans",
-       "score": "3",
-       "winner": false,
-       "q": [
-        "3",
-        "0",
-        "0",
-        "0"
-       ]
-      },
-      "away": {
-       "id": "34",
-       "abbr": "HOU",
-       "name": "Houston Texans",
-       "score": "26",
-       "winner": true,
-       "q": [
-        "3",
-        "9",
-        "7",
-        "7"
-       ]
-      },
-      "venue": "Nissan Stadium, Nashville"
-     }
-    ],
-    "next": {
-     "id": "401873152",
-     "date": "2026-12-27T21:05Z",
-     "week": 16,
-     "season": "2026",
-     "type": "reg",
-     "stype": 2,
-     "completed": false,
-     "timeValid": true,
-     "home": {
-      "id": "13",
-      "abbr": "LV",
-      "name": "Las Vegas Raiders",
-      "score": null,
-      "winner": false,
-      "q": null
-     },
-     "away": {
-      "id": "10",
-      "abbr": "TEN",
-      "name": "Tennessee Titans",
-      "score": null,
-      "winner": false,
-      "q": null
-     },
-     "venue": "Allegiant Stadium, Las Vegas"
-    }
-   },
    "TB": {
     "id": "27",
     "abbr": "TB",
@@ -15645,12 +15227,49 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
     "standing": "2nd in NFC East",
     "record": {
-     "total": "6-7-1",
+     "total": "7-7-1",
      "home": "4-3-1",
-     "road": "2-4"
+     "road": "3-4"
     },
     "venue": "Northwest Stadium, Landover, MD",
     "last10": [
+     {
+      "id": "401873147",
+      "date": "2026-12-27T01:00Z",
+      "week": 16,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "16",
+       "abbr": "MIN",
+       "name": "Minnesota Vikings",
+       "score": "10",
+       "winner": false,
+       "q": [
+        "7",
+        "3",
+        "0",
+        "0"
+       ]
+      },
+      "away": {
+       "id": "28",
+       "abbr": "WSH",
+       "name": "Washington Commanders",
+       "score": "17",
+       "winner": true,
+       "q": [
+        "0",
+        "3",
+        "7",
+        "7"
+       ]
+      },
+      "venue": "U.S. Bank Stadium, Minneapolis"
+     },
      {
       "id": "401873127",
       "date": "2026-12-20T18:00Z",
@@ -15985,60 +15604,21 @@
        ]
       },
       "venue": "Levi's Stadium, Santa Clara"
-     },
-     {
-      "id": "401872988",
-      "date": "2026-10-11T17:00Z",
-      "week": 5,
-      "season": "2026",
-      "type": "reg",
-      "stype": 2,
-      "completed": true,
-      "timeValid": true,
-      "home": {
-       "id": "28",
-       "abbr": "WSH",
-       "name": "Washington Commanders",
-       "score": "27",
-       "winner": false,
-       "q": [
-        "6",
-        "6",
-        "7",
-        "8",
-        "0"
-       ]
-      },
-      "away": {
-       "id": "19",
-       "abbr": "NYG",
-       "name": "New York Giants",
-       "score": "27",
-       "winner": false,
-       "q": [
-        "3",
-        "0",
-        "10",
-        "14",
-        "0"
-       ]
-      },
-      "venue": "Northwest Stadium, Landover"
      }
     ],
     "next": {
-     "id": "401873147",
-     "date": "2026-12-27T01:00Z",
-     "week": 16,
+     "id": "401873160",
+     "date": "2027-01-02T21:30Z",
+     "week": 17,
      "season": "2026",
      "type": "reg",
      "stype": 2,
      "completed": false,
      "timeValid": true,
      "home": {
-      "id": "16",
-      "abbr": "MIN",
-      "name": "Minnesota Vikings",
+      "id": "30",
+      "abbr": "JAX",
+      "name": "Jacksonville Jaguars",
       "score": null,
       "winner": false,
       "q": null
@@ -16051,7 +15631,425 @@
       "winner": false,
       "q": null
      },
-     "venue": "U.S. Bank Stadium, Minneapolis"
+     "venue": "EverBank Stadium, Jacksonville"
+    }
+   },
+   "TEN": {
+    "id": "10",
+    "abbr": "TEN",
+    "name": "Tennessee Titans",
+    "short": "Titans",
+    "location": "Tennessee",
+    "color": "4495d2",
+    "alt": "001532",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+    "standing": "14th in American Football Conference",
+    "record": {
+     "total": "3-11",
+     "home": "2-5",
+     "road": "1-6"
+    },
+    "venue": "Nissan Stadium, Nashville, TN",
+    "last10": [
+     {
+      "id": "401873131",
+      "date": "2026-12-20T18:00Z",
+      "week": 15,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "10",
+       "abbr": "TEN",
+       "name": "Tennessee Titans",
+       "score": "20",
+       "winner": true,
+       "q": [
+        "14",
+        "6",
+        "0",
+        "0"
+       ]
+      },
+      "away": {
+       "id": "11",
+       "abbr": "IND",
+       "name": "Indianapolis Colts",
+       "score": "14",
+       "winner": false,
+       "q": [
+        "0",
+        "7",
+        "7",
+        "0"
+       ]
+      },
+      "venue": "Nissan Stadium, Nashville"
+     },
+     {
+      "id": "401873117",
+      "date": "2026-12-13T18:00Z",
+      "week": 14,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Lions",
+       "score": "31",
+       "winner": true,
+       "q": [
+        "7",
+        "10",
+        "14",
+        "0"
+       ]
+      },
+      "away": {
+       "id": "10",
+       "abbr": "TEN",
+       "name": "Tennessee Titans",
+       "score": "24",
+       "winner": false,
+       "q": [
+        "0",
+        "10",
+        "0",
+        "14"
+       ]
+      },
+      "venue": "Ford Field, Detroit"
+     },
+     {
+      "id": "401873102",
+      "date": "2026-12-06T18:00Z",
+      "week": 13,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "10",
+       "abbr": "TEN",
+       "name": "Tennessee Titans",
+       "score": "27",
+       "winner": true,
+       "q": [
+        "10",
+        "3",
+        "7",
+        "7"
+       ]
+      },
+      "away": {
+       "id": "28",
+       "abbr": "WSH",
+       "name": "Washington Commanders",
+       "score": "20",
+       "winner": false,
+       "q": [
+        "0",
+        "3",
+        "7",
+        "10"
+       ]
+      },
+      "venue": "Nissan Stadium, Nashville"
+     },
+     {
+      "id": "401873090",
+      "date": "2026-11-29T18:00Z",
+      "week": 12,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "30",
+       "abbr": "JAX",
+       "name": "Jacksonville Jaguars",
+       "score": "37",
+       "winner": true,
+       "q": [
+        "7",
+        "21",
+        "3",
+        "6"
+       ]
+      },
+      "away": {
+       "id": "10",
+       "abbr": "TEN",
+       "name": "Tennessee Titans",
+       "score": "20",
+       "winner": false,
+       "q": [
+        "7",
+        "3",
+        "10",
+        "0"
+       ]
+      },
+      "venue": "EverBank Stadium, Jacksonville"
+     },
+     {
+      "id": "401873073",
+      "date": "2026-11-22T18:00Z",
+      "week": 11,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "6",
+       "abbr": "DAL",
+       "name": "Dallas Cowboys",
+       "score": "51",
+       "winner": true,
+       "q": [
+        "13",
+        "14",
+        "14",
+        "10"
+       ]
+      },
+      "away": {
+       "id": "10",
+       "abbr": "TEN",
+       "name": "Tennessee Titans",
+       "score": "30",
+       "winner": false,
+       "q": [
+        "3",
+        "6",
+        "14",
+        "7"
+       ]
+      },
+      "venue": "AT&T Stadium, Arlington"
+     },
+     {
+      "id": "401873057",
+      "date": "2026-11-15T18:00Z",
+      "week": 10,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "10",
+       "abbr": "TEN",
+       "name": "Tennessee Titans",
+       "score": "23",
+       "winner": false,
+       "q": [
+        "3",
+        "7",
+        "6",
+        "7"
+       ]
+      },
+      "away": {
+       "id": "30",
+       "abbr": "JAX",
+       "name": "Jacksonville Jaguars",
+       "score": "40",
+       "winner": true,
+       "q": [
+        "7",
+        "9",
+        "7",
+        "17"
+       ]
+      },
+      "venue": "Nissan Stadium, Nashville"
+     },
+     {
+      "id": "401873031",
+      "date": "2026-11-01T18:00Z",
+      "week": 8,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "4",
+       "abbr": "CIN",
+       "name": "Cincinnati Bengals",
+       "score": "43",
+       "winner": true,
+       "q": [
+        "0",
+        "14",
+        "9",
+        "13",
+        "7"
+       ]
+      },
+      "away": {
+       "id": "10",
+       "abbr": "TEN",
+       "name": "Tennessee Titans",
+       "score": "36",
+       "winner": false,
+       "q": [
+        "13",
+        "0",
+        "8",
+        "15",
+        "0"
+       ]
+      },
+      "venue": "Paycor Stadium, Cincinnati"
+     },
+     {
+      "id": "401873013",
+      "date": "2026-10-25T17:00Z",
+      "week": 7,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "10",
+       "abbr": "TEN",
+       "name": "Tennessee Titans",
+       "score": "24",
+       "winner": false,
+       "q": [
+        "14",
+        "0",
+        "0",
+        "10"
+       ]
+      },
+      "away": {
+       "id": "5",
+       "abbr": "CLE",
+       "name": "Cleveland Browns",
+       "score": "27",
+       "winner": true,
+       "q": [
+        "7",
+        "10",
+        "0",
+        "10"
+       ]
+      },
+      "venue": "Nissan Stadium, Nashville"
+     },
+     {
+      "id": "401873003",
+      "date": "2026-10-18T17:00Z",
+      "week": 6,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "11",
+       "abbr": "IND",
+       "name": "Indianapolis Colts",
+       "score": "20",
+       "winner": false,
+       "q": [
+        "0",
+        "13",
+        "0",
+        "7"
+       ]
+      },
+      "away": {
+       "id": "10",
+       "abbr": "TEN",
+       "name": "Tennessee Titans",
+       "score": "26",
+       "winner": true,
+       "q": [
+        "0",
+        "0",
+        "6",
+        "20"
+       ]
+      },
+      "venue": "Lucas Oil Stadium, Indianapolis"
+     },
+     {
+      "id": "401872984",
+      "date": "2026-10-11T17:00Z",
+      "week": 5,
+      "season": "2026",
+      "type": "reg",
+      "stype": 2,
+      "completed": true,
+      "timeValid": true,
+      "home": {
+       "id": "10",
+       "abbr": "TEN",
+       "name": "Tennessee Titans",
+       "score": "3",
+       "winner": false,
+       "q": [
+        "3",
+        "0",
+        "0",
+        "0"
+       ]
+      },
+      "away": {
+       "id": "34",
+       "abbr": "HOU",
+       "name": "Houston Texans",
+       "score": "26",
+       "winner": true,
+       "q": [
+        "3",
+        "9",
+        "7",
+        "7"
+       ]
+      },
+      "venue": "Nissan Stadium, Nashville"
+     }
+    ],
+    "next": {
+     "id": "401873152",
+     "date": "2026-12-27T21:05Z",
+     "week": 16,
+     "season": "2026",
+     "type": "reg",
+     "stype": 2,
+     "completed": false,
+     "timeValid": true,
+     "home": {
+      "id": "13",
+      "abbr": "LV",
+      "name": "Las Vegas Raiders",
+      "score": null,
+      "winner": false,
+      "q": null
+     },
+     "away": {
+      "id": "10",
+      "abbr": "TEN",
+      "name": "Tennessee Titans",
+      "score": null,
+      "winner": false,
+      "q": null
+     },
+     "venue": "Allegiant Stadium, Las Vegas"
     }
    }
   },
@@ -24529,23 +24527,33 @@
     "season": "2026",
     "type": "reg",
     "stype": 2,
-    "completed": false,
+    "completed": true,
     "timeValid": true,
     "home": {
      "id": "11",
      "abbr": "IND",
      "name": "Indianapolis Colts",
-     "score": null,
+     "score": "23",
      "winner": false,
-     "q": null
+     "q": [
+      "6",
+      "10",
+      "0",
+      "7"
+     ]
     },
     "away": {
      "id": "4",
      "abbr": "CIN",
      "name": "Cincinnati Bengals",
-     "score": null,
-     "winner": false,
-     "q": null
+     "score": "41",
+     "winner": true,
+     "q": [
+      "7",
+      "13",
+      "14",
+      "7"
+     ]
     },
     "venue": "Lucas Oil Stadium, Indianapolis"
    },
@@ -24556,23 +24564,33 @@
     "season": "2026",
     "type": "reg",
     "stype": 2,
-    "completed": false,
+    "completed": true,
     "timeValid": true,
     "home": {
      "id": "16",
      "abbr": "MIN",
      "name": "Minnesota Vikings",
-     "score": null,
+     "score": "10",
      "winner": false,
-     "q": null
+     "q": [
+      "7",
+      "3",
+      "0",
+      "0"
+     ]
     },
     "away": {
      "id": "28",
      "abbr": "WSH",
      "name": "Washington Commanders",
-     "score": null,
-     "winner": false,
-     "q": null
+     "score": "17",
+     "winner": true,
+     "q": [
+      "0",
+      "3",
+      "7",
+      "7"
+     ]
     },
     "venue": "U.S. Bank Stadium, Minneapolis"
    },
